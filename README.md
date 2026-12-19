@@ -53,7 +53,7 @@ If a TAS is not currently being playbacked, the top right corner of the screen w
 
 Once you've written you playback JSON, press `Ctrl` to select and run your playback JSON file. Once selected, the mod will move the in-game mouse pointer to each position in the playback JSON for each frame.
 
-That's it for the basics of creating a TAS! Writing positions on the playback JSON by hand can be hard and time-consuming, so I reccomend writing up your own scripts to create JSON files, like a Python program or a GUI interface.
+That's it for the basics of creating a TAS! Writing positions on the playback JSON by hand can be hard and time-consuming, so I reccomend writing up your own scripts to create JSON files, like a Python program or GUI.
 
 This mod also comes with some additional features to help you create TASes.
 

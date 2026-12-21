@@ -57,7 +57,7 @@ That's it for the basics of creating a TAS! Writing positions on the playback JS
 
 This mod also comes with some additional features to help you create TASes.
 
-Left clicking will also show the checkpoints on your current level. Checkpoints are internally used to check if you've created a loop. For a loop to be considered such, you must *stop* at each checkpoint in sequence.
+Left clicking will also draw a line from the clicked position to your mouse, and show the checkpoints on your current level. Checkpoints are internally used to check if you've created a loop. For a loop to be considered such, you must *stop* at each checkpoint in sequence.
 
 ![Game screenshot, showing a level's checkpoints](readme_images/checkpoints_example.png)
 
@@ -66,6 +66,21 @@ If you open the pause menu, you'll be able to see information about the current 
 ![Game screenshot, showing a set's frames between beats and frames after first beat. Plaese ignore the position label being on top of this text](readme_images/bpm_example.png)
 
 And lastly, pressing `Shift` enables frame-by-frame mode, which stops the current music and all time-based hazards. Left-clicking in frame-by-frame mode will advance music and hazards for one frame.
+
+You can also enable frame-by-frame mode during a TAS by adding a `frame_advance_start` property to the playback JSON, like this:
+
+```json
+{
+    "frame_advance_start": 5,
+    "mouse_positions": [
+        [320, 110],
+        [469, 259],
+        ...
+    ]
+}
+```
+
+`frame_advance_start: n` will enable frame-by-frame at the `n`-th frame. On the example above, frame advance will be enabled on the fifth frame.
 
 Both visible checkpoints and frame-by-frame mode are disabled on level reset.
 
